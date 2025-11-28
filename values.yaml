@@ -1,0 +1,18 @@
+# Параметры развёртывания ClickHouse в Kubernetes
+
+clickhouse:
+  image: "clickhouse/clickhouse-server"
+  version: "23.8"
+  replicas: 1
+  storageSize: "5Gi"
+
+  # Список пользователей ClickHouse
+  users:
+    - name: "user06"
+      password: "1234"
+      profile: "default"
+      networks: "0.0.0.0/0"
+    - name: "readonly"
+      password: "readonly"
+      profile: "readonly"
+      networks: "0.0.0.0/0"
