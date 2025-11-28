@@ -1,7 +1,7 @@
-# ClickHouse Single Node Deployment (Kubernetes)
+# ClickHouse Single Node
 
-Это простое техническое решение для развёртывания **одиночного
-экземпляра ClickHouse** в Kubernetes с параметризацией версии и
+**одиночный
+экземпляр ClickHouse** в Kubernetes с параметризацией версии и
 пользователей.
 
 ## Стек
